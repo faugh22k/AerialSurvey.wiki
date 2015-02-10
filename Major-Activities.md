@@ -48,8 +48,8 @@
 
 1. at least ground speed
 2. details
-   1. adsfl
-      2. asdfl
+   * adsfl
+      * asdfl
 
 ### Sixth...
 
