@@ -3,7 +3,7 @@
 ### Find GIS and GPS libraries
 
 1. details
-2. details kgvabhds 
+2. details 
 
 ### Display Flight Lines, Ramps
 
@@ -14,7 +14,13 @@
 
 1. something here
 
-### 
+### Zoom
+
+1. details
+
+### Automatic Rotation
+
+1. details
 
 # Medium
 
