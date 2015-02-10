@@ -10,9 +10,12 @@
 1. Read GIS Data
 2. Read GPS Data
 
-## Thursday, 26th February
+## Tuesday, 24th February
 
 1. Draw Flight Lines, Ramps
+
+## Thursday, 26th February
+
 2. Draw Breadcrumbs
 
 ## Next Date
