@@ -1,6 +1,3 @@
-1. Find GIS and GPS libraries
-2. 
-
 # High
 
 ### Find GIS and GPS libraries
