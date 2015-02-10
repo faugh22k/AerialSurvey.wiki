@@ -24,15 +24,23 @@
 
 # Medium
 
-### Third...
+### Display GIS Map Data
 
 1. details
 2. details
 
-### Fourth...
+### Save Completed Flight Path
 
 1. details
 2. details
+
+### Change Line Weights and Colours
+
+1. details
+
+### Import and Delete Flight Paths
+
+1. details
 
 # Low
 
