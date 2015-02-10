@@ -47,9 +47,7 @@
 ### Display GPS Data
 
 1. at least ground speed
-2. details
-   * adsfl
-      * asdfl
+2. details 
 
 ### Sixth...
 
