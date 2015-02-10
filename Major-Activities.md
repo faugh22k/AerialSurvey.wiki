@@ -1,1 +1,3 @@
-(prioritize our major activities here)
+1. Find GIS and GPS libraries
+
+2. 
