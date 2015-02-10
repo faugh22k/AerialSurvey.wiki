@@ -49,7 +49,11 @@
 1. at least ground speed
 2. details 
 
-### Sixth...
+### Toggle Automatic Rotation
 
 1. details
 2. details
+
+### Translation between mph and knots
+
+1. details
