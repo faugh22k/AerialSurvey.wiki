@@ -5,21 +5,15 @@
    * if applicable, hello world written
 3. Emulation Environment Found
 
-## Next Date
+## Friday, 20th February
 
 1. Read GIS Data
+2. Read GPS Data
 
-## Next Date
+## Thursday, 26th February
 
 1. Draw Flight Lines, Ramps
-
-## Next Date
-
-1. Read GPS Data
-
-## Next Date
-
-1. Draw Breadcrumbs
+2. Draw Breadcrumbs
 
 ## Next Date
 
