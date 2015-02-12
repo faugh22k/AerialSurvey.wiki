@@ -37,16 +37,16 @@
 1. details
 2. details
 
-### Display GIS Map Data
-
-1. details
-2. details
-# Low
-
 ### Display GPS Data
 
 1. at least ground speed
 2. details 
+
+### Display GIS Map Data
+
+1. details
+2. details
+# Low 
 
 ### Toggle Automatic Rotation
 
