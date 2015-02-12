@@ -23,7 +23,11 @@
 
 ## Tuesday, 3rd March
 
-2. Draw Breadcrumbs
+1. Draw Breadcrumbs
+
+## Thursday, 5th March
+
+1. Allow user to clear breadcrumb display
 
 ## Tuesday, 10th March
 
