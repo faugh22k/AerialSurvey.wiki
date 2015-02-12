@@ -24,11 +24,6 @@
 
 # Medium
 
-### Display GIS Map Data
-
-1. details
-2. details
-
 ### Change Line Weights and Colours
 
 1. details
@@ -42,6 +37,10 @@
 1. details
 2. details
 
+### Display GIS Map Data
+
+1. details
+2. details
 # Low
 
 ### Display GPS Data
