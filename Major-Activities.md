@@ -2,17 +2,16 @@
 
 ### Find GIS and GPS libraries
 
-1. details
-2. details 
+1. library to interact with GIS files. Priority: interacting with shapefiles. 
+2. library to connect to GPS, interpret the streaming data 
 
 ### Display Flight Lines, Ramps
 
-1. details
-2. details
+1. flight lines and ramps have different colors from each other 
 
 ### Read GPS Data; Draw Breadcrumbs
 
-1. something here
+1. breadcrumbs display where the plane has been
 
 ### Zoom
 
@@ -63,4 +62,4 @@
 
 ### Display data in mph and knots
 
-1. allow user to choose which units to use
+1. allow user to choose which units to use for the display of gps data
