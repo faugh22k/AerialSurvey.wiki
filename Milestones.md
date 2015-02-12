@@ -13,7 +13,7 @@
 ## Tuesday, 24th February
 
 1. Draw Flight Lines, Ramps
-2. Display primitive GPS data
+2. Display simple GPS data   
    * (Though this display is not high priority, displaying it will help us during testing, so we might as well have it early on)
 
 ## Thursday 26th February
