@@ -5,3 +5,6 @@
 2. [Shapefile C Library](http://shapelib.maptools.org)
 3. [Shapefile Python Library - code.google.com](https://code.google.com/p/pyshp/wiki/PyShpDocs)
 4. [Texas University Libraries](http://library.tamu.edu/about/collections/map-gis-collections-services/gis-data-online-interactive-maps/gis-online-data.html)
+
+# Possible GPS Communication Libraries
+1. [stackoverflow about GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
