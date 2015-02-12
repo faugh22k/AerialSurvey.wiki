@@ -46,6 +46,7 @@
 
 1. details
 2. details
+  
 # Low 
 
 ### Toggle Automatic Rotation
