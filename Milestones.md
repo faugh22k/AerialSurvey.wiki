@@ -36,20 +36,20 @@
 
 ## _(spring break)_
 
-## Next Date 
+## Wednesday, 25th March 
 
 1. Create interface for importing/loading files.
 2. Create interface for deleting files form the tablet. 
 
-## Next Date
+## Thursday, 2nd April 
 
 1. Option to save the flight data (the flight lines, ramps, and breadcrumbs) upon program exit. 
 
-## Next Date
+## Thursday, 9th April
 
 1. Display background map 
 
-## Next Date
+## Thursday, 16th April
 
 1. Toggle automatic rotation
 2. Allow data display to be in mph and knots
