@@ -30,9 +30,11 @@
 1. Zoom
 2. Automatic Rotation
 
-## Next Date
+## Friday, 13th March
 
 1. Add ability to change line weights and colors. 
+
+## _(spring break)_
 
 ## Next Date 
 
