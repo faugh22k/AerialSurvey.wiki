@@ -53,3 +53,9 @@
 
 1. Toggle automatic rotation
 2. Allow data display to be in mph and knots
+
+## Testing and Debugging Buffer Period
+
+## Thursday, April 30th
+
+**Project Delivery**
