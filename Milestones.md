@@ -8,22 +8,46 @@
 ## Friday, 20th February
 
 1. Read GIS Data
-2. Read GPS Data
+2. Read GPS Data 
 
 ## Tuesday, 24th February
 
 1. Draw Flight Lines, Ramps
+2. Display primitive GPS data
+   * (Though this display is not high priority, displaying it will help us during testing, so we might as well have it early on)
+
+## Thursday 26th February
+
+1. Find GPS position relative to flight line position
+   * (GPS position needs to be mapped back to whatever coordinate system the flight lines use)
 
 ## Tuesday, 3rd March
 
 2. Draw Breadcrumbs
 
-## Next Date
+## Tuesday, 10th March
 
 1. Zoom
+2. Automatic Rotation
 
 ## Next Date
 
-1. Automatic Rotation
+1. Add ability to change line weights and colors. 
+
+## Next Date 
+
+1. Create interface for importing/loading files.
+2. Create interface for deleting files form the tablet. 
 
 ## Next Date
+
+1. Option to save the flight data (the flight lines, ramps, and breadcrumbs) upon program exit. 
+
+## Next Date
+
+1. Display background map 
+
+## Next Date
+
+1. Toggle automatic rotation
+2. Allow data display to be in mph and knots
