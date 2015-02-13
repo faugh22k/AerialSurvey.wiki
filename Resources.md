@@ -13,5 +13,5 @@
 2. Posts about GPS and Python
    * [gps, python, google maps](https://helentronica.wordpress.com/2014/05/20/gps-module-python-google-maps-all-in-one/)
    * [python gps port communication post: gpsd](https://www.sparkfun.com/tutorials/403) 
-3. [python garmin library](https://github.com/quentinsf/pygarmin)
-5. 
+3. [python garmin library: pygarmin](https://github.com/quentinsf/pygarmin)
+4. [pygps](http://linux.softpedia.com/get/Utilities/pygps-6071.shtml)
