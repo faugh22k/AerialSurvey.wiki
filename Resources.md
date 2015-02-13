@@ -2,9 +2,10 @@
 
 # Possible GIS Shapefile Libraries
 1. [http://en.wikipedia.org/wiki/Shapefile](http://en.wikipedia.org/wiki/Shapefile)
-2. [Shapefile C Library](http://shapelib.maptools.org)
-3. [Shapefile Python Library - code.google.com](https://code.google.com/p/pyshp/wiki/PyShpDocs)
-4. [Texas University Libraries](http://library.tamu.edu/about/collections/map-gis-collections-services/gis-data-online-interactive-maps/gis-online-data.html)
+2. [Shapefile Python Library - code.google.com](https://code.google.com/p/pyshp/wiki/PyShpDocs)
+3. [Shapefile C Library](http://shapelib.maptools.org) 
+4. [Texas University Libraries](http://library.tamu.edu/about/collections/map-gis-collections-services/gis-data-online-interactive-maps/gis-online-data.html) 
+
 
 # Possible GPS Communication Libraries
 1. StackOverflow
