@@ -10,4 +10,8 @@
 1. StackOverflow
    * [general GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
    * [python gps communication](http://stackoverflow.com/questions/953701/which-gps-library-would-you-recommend-for-python)
-2. [python gps port communication](https://www.sparkfun.com/tutorials/403)
+2. Posts about GPS and Python
+   * [gps, python, google maps](https://helentronica.wordpress.com/2014/05/20/gps-module-python-google-maps-all-in-one/)
+3. [python gps port communication post](https://www.sparkfun.com/tutorials/403)
+4. [python garmin library](https://github.com/quentinsf/pygarmin)
+5. 
