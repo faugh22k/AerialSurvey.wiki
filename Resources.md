@@ -4,6 +4,9 @@
 1. [http://en.wikipedia.org/wiki/Shapefile](http://en.wikipedia.org/wiki/Shapefile)
 2. **Python**
    * [Shapefile Python Library - code.google.com](https://code.google.com/p/pyshp/wiki/PyShpDocs)
+   * [GeospatialPython](http://geospatialpython.com/2010/11/introducing-python-shapefile-library.html)
+   * [forum post about libraries](http://gis.stackexchange.com/questions/64146/python-script-examples-for-geoprocessing-shapefiles-without-using-arcpy)
+   * [power point about working with shapefiles in python](http://www.cimms.ou.edu/~lakshman/spatialprogramming/chapter03_basicgis/ch03_basicgis.pdf)
 3. [Shapefile C Library](http://shapelib.maptools.org) 
 4. [Texas University Libraries](http://library.tamu.edu/about/collections/map-gis-collections-services/gis-data-online-interactive-maps/gis-online-data.html) 
 
