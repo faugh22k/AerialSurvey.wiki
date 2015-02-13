@@ -8,3 +8,4 @@
 
 # Possible GPS Communication Libraries
 1. [stackoverflow about GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
+2. [python gps port communication](https://www.sparkfun.com/tutorials/403)
