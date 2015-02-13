@@ -7,5 +7,7 @@
 4. [Texas University Libraries](http://library.tamu.edu/about/collections/map-gis-collections-services/gis-data-online-interactive-maps/gis-online-data.html)
 
 # Possible GPS Communication Libraries
-1. [stackoverflow about GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
+1. StackOverflow
+   * [general GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
+   * [python gps communication](http://stackoverflow.com/questions/953701/which-gps-library-would-you-recommend-for-python)
 2. [python gps port communication](https://www.sparkfun.com/tutorials/403)
