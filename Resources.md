@@ -39,3 +39,4 @@
    * [Microsoft Visual Studio Free Version (with python)](http://www.visualstudio.com/en-us/products/visual-studio-community-vs)
    * [Surface Simulator](https://msdn.microsoft.com/en-us/library/ee804952%28v=surface.10%29.aspx)
    * [Input Simulator](https://msdn.microsoft.com/en-us/library/ff727737.aspx)
+   * [Input Visualiser](https://msdn.microsoft.com/en-us/library/ff727825.aspx)
