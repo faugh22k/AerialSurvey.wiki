@@ -27,9 +27,9 @@
 # Python Resources
    * (I have python 2.7.5)
    * [python website](https://www.python.org/)
+   * [IDE suggestions](http://www.fullstackpython.com/development-environments.html)
    * Guides/Referneces
       * [overview, with more detailed resources in sidebar](http://www.tutorialspoint.com/python/python_quick_guide.htm)
       * [syntax reference](http://www.tutorialspoint.com/python/python_basic_syntax.htm)
       * [interactive tutorial](http://www.learnpython.org/)
-      * [IDE suggestions](http://www.fullstackpython.com/development-environments.html)
       * [list of further resources](http://www.fullstackpython.com/best-python-resources.html)
