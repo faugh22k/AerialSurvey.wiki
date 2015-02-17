@@ -22,3 +22,12 @@
 4. [pygps](http://linux.softpedia.com/get/Utilities/pygps-6071.shtml)
 5. [pynmea (library to parse NMEA strings)](https://code.google.com/p/pynmea/)
 6. [debian](https://packages.debian.org/squeeze/python-gps) [debian later version](https://packages.debian.org/wheezy/python-gps)
+
+
+# Python Resources
+   * (I have python 2.7.5)
+   * [python website](https://www.python.org/)
+   * Guides/Referneces
+      * (overview)[http://www.tutorialspoint.com/python/python_quick_guide.htm]
+      * (syntax reference)[http://www.tutorialspoint.com/python/python_basic_syntax.htm]
+      * (tutorial)[http://www.learnpython.org/]
