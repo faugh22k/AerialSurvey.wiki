@@ -36,5 +36,5 @@
 
 # Emulators
    * [list for many devices](http://www.mobilexweb.com/emulators)
-   * [Microsoft Visual Studio Free Community Version (with python)](http://www.visualstudio.com/en-us/products/visual-studio-community-vs)
+   * [Microsoft Visual Studio Free Version (with python)](http://www.visualstudio.com/en-us/products/visual-studio-community-vs)
    * [Surface Simulator](https://msdn.microsoft.com/en-us/library/ee804952%28v=surface.10%29.aspx)
