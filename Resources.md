@@ -28,6 +28,6 @@
    * (I have python 2.7.5)
    * [python website](https://www.python.org/)
    * Guides/Referneces
-      * (overview)[http://www.tutorialspoint.com/python/python_quick_guide.htm]
-      * (syntax reference)[http://www.tutorialspoint.com/python/python_basic_syntax.htm]
-      * (tutorial)[http://www.learnpython.org/]
+      * [overview](http://www.tutorialspoint.com/python/python_quick_guide.htm)
+      * [syntax reference](http://www.tutorialspoint.com/python/python_basic_syntax.htm)
+      * [tutorial](http://www.learnpython.org/)
