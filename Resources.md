@@ -30,4 +30,4 @@
    * Guides/Referneces
       * [overview, with more detailed resources in sidebar](http://www.tutorialspoint.com/python/python_quick_guide.htm)
       * [syntax reference](http://www.tutorialspoint.com/python/python_basic_syntax.htm)
-      * [tutorial](http://www.learnpython.org/)
+      * [interactive tutorial](http://www.learnpython.org/)
