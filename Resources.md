@@ -33,3 +33,8 @@
       * [syntax reference](http://www.tutorialspoint.com/python/python_basic_syntax.htm)
       * [interactive tutorial](http://www.learnpython.org/)
       * [list of further resources](http://www.fullstackpython.com/best-python-resources.html)
+
+# Emulators
+   * [list for many devices](http://www.mobilexweb.com/emulators)
+   * [Microsoft Visual Studio](http://www.eweek.com/c/a/Application-Development/Microsoft-Visual-Studio-2012-Tablet-Emulator-Among-the-New-Features-380692)
+   * [Surface Simulator](https://msdn.microsoft.com/en-us/library/ee804952%28v=surface.10%29.aspx)
