@@ -36,5 +36,5 @@
 
 # Emulators
    * [list for many devices](http://www.mobilexweb.com/emulators)
-   * [Microsoft Visual Studio](http://www.eweek.com/c/a/Application-Development/Microsoft-Visual-Studio-2012-Tablet-Emulator-Among-the-New-Features-380692)
+   * [Microsoft Visual Studio Free Community Version (with python)](http://www.visualstudio.com/en-us/products/visual-studio-community-vs)
    * [Surface Simulator](https://msdn.microsoft.com/en-us/library/ee804952%28v=surface.10%29.aspx)
