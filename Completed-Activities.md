@@ -3,7 +3,7 @@
 ## Choose Libraries
 _completed: February 17th_
 
-1. GIS: [pyshp, Python shapefile library](https://code.google.com/p/pyshp/wiki/PyShpDocs)
+1. GIS: [pyshp: Python shapefile library](https://code.google.com/p/pyshp/wiki/PyShpDocs)
 2. GPS: gpsd
    * [post about project with gpsd](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
    * [simple example](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
