@@ -20,6 +20,7 @@
    * [about gpsd and bindings](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
 3. [pygarmin](https://github.com/quentinsf/pygarmin) 
 4. [pygps](http://linux.softpedia.com/get/Utilities/pygps-6071.shtml)
+   * [post/tutorial for raspberry-pi](https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-your-gps)
 5. [pynmea (library to parse NMEA strings)](https://code.google.com/p/pynmea/)
 6. [debian](https://packages.debian.org/squeeze/python-gps) [debian later version](https://packages.debian.org/wheezy/python-gps)
 
