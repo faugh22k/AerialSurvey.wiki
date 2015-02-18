@@ -19,4 +19,4 @@
    * Progress: 
       * We are waiting on the GPS from Thomas, and working on other areas in the meantime
 
-**Goal: ** Complete by Friday, February 20th
+**Goal:** Complete by Friday, February 20th 
