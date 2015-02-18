@@ -7,7 +7,11 @@
    * Progress:
       * Library installed
       * flightlines shapefile opened
-      * some fields accessed
+      * most relevant fields accessed:
+         * the individual shapes in the file
+         * each shape's shape type
+         * each shape's points 
+            * since we have lines, that means to x,y coordinates
 2. GPS
    * Tasks: 
       * Install gpsd
