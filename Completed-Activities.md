@@ -1,7 +1,7 @@
 (document the completed activities. When an activity is complete, move its documentation from the in-progress page to the completed page. Note the date when the activity was completed) 
 
 ## Choose Libraries
-_completed: February 17th_
+_completed: Tuesday, February 17th_
 
 1. GIS: pyshp
    * [github repository](https://github.com/GeospatialPython/pyshp) 
