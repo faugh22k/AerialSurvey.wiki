@@ -1,6 +1,4 @@
-(contains in-progress activities. The activities here should identify the finer-grained tasks involved in the activity, who each is assigned to and when, and progress that we are making on the tasks)
-
-### Read GIS and GPS data
+### Read GIS and GPS data 
 1. GIS
    * Tasks:
       * Install pyshp
