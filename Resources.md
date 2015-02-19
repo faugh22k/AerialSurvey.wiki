@@ -40,7 +40,8 @@
       * [list of further resources](http://www.fullstackpython.com/best-python-resources.html)
    * Tkinter
       * [python.org docs](https://docs.python.org/2/library/tk.html) 
-      * [tutorial](http://www.python-course.eu/python_tkinter.php)
+      * [general tutorial](http://www.python-course.eu/python_tkinter.php)
+      * [canvas tutorial](http://effbot.org/tkinterbook/canvas.htm)
 
 # Emulators
    * [list for many devices](http://www.mobilexweb.com/emulators)
