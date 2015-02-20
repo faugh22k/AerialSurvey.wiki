@@ -15,18 +15,20 @@
 
 
 # Possible GPS Communication Libraries
-1. StackOverflow
+1. gpsd
+   * [project website](http://www.catb.org/gpsd/index.html)
+   * [example](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
+2. StackOverflow
    * [general GPS communication](http://stackoverflow.com/questions/2226988/what-is-the-best-programming-language-to-write-desktop-gps-tracking-system)
    * [python gps communication](http://stackoverflow.com/questions/953701/which-gps-library-would-you-recommend-for-python)
-2. Posts about GPS and Python
+3. Posts about GPS and Python
    * [gps, python, google maps](https://helentronica.wordpress.com/2014/05/20/gps-module-python-google-maps-all-in-one/)
    * [python gps port communication post: gpsd](https://www.sparkfun.com/tutorials/403) 
-   * [about gpsd and bindings](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
-3. [pygarmin](https://github.com/quentinsf/pygarmin) 
-4. [pygps](http://linux.softpedia.com/get/Utilities/pygps-6071.shtml)
+4. [pygarmin](https://github.com/quentinsf/pygarmin) 
+5. [pygps](http://linux.softpedia.com/get/Utilities/pygps-6071.shtml)
    * [post/tutorial for raspberry-pi](https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-your-gps)
-5. [pynmea (library to parse NMEA strings)](https://code.google.com/p/pynmea/)
-6. [debian](https://packages.debian.org/squeeze/python-gps) [debian later version](https://packages.debian.org/wheezy/python-gps)
+6. [pynmea (library to parse NMEA strings)](https://code.google.com/p/pynmea/)
+7. [debian](https://packages.debian.org/squeeze/python-gps) [debian later version](https://packages.debian.org/wheezy/python-gps)
 
 
 # Python Resources
