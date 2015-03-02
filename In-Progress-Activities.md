@@ -25,7 +25,19 @@
 
 ## Fix Asus Eee PC
 _Windows 7 Home Premium successfully installed._  
-*
+
+* Programs Installed:
+   * Development-Related
+      * Python 2.7.9
+      * GitHub (includes Git and Git Shell for command-line commands)
+      * Sublime Text 2.0.2
+   * Security
+      * McAfee VirusScan Enterprise (The School's)
+      * Spybot - Search & Destroy (Free Version)
+   * Others
+      * Google Chrome (includes Adobe Flash Player, apparently)
+      * Adobe Reader XI
+      * Java 8 SE Runtime Environment
 
 
 
