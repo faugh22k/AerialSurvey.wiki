@@ -1,4 +1,4 @@
-### Read GIS and GPS data 
+## Read GIS and GPS data 
 1. GIS
    * Tasks:
       * Install pyshp
@@ -23,7 +23,7 @@
 
 **Goal:** Complete by Friday, February 20th 
 
-### Fix Asus Eee PC
+## Fix Asus Eee PC
 
 
 
