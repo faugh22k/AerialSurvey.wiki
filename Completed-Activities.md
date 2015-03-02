@@ -1,4 +1,4 @@
-### Choose Libraries   
+## Choose Libraries   
 _completed: Tuesday, February 17th_
 
 1. GIS: pyshp
@@ -9,6 +9,23 @@ _completed: Tuesday, February 17th_
 2. GPS: gpsd
    * [post about project with gpsd](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
    * [simple example](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
+
+## Fix Asus Eee PC
+_completed: Sunday, March 1st_
+
+* Windows 7 Home Premium successfully installed.  
+* Programs Installed:
+   * Development-Related
+      * Python 2.7.9
+      * GitHub (includes Git and Git Shell for command-line commands)
+      * Sublime Text 2.0.2
+   * Security
+      * McAfee VirusScan Enterprise (The School's)
+      * Spybot - Search & Destroy (Free Version)
+   * Others
+      * Google Chrome (includes Adobe Flash Player, apparently)
+      * Adobe Reader XI
+      * Java 8 SE Runtime Environment
 
 
  
