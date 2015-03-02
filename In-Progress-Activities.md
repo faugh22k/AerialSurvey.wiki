@@ -23,7 +23,7 @@
 
 **Goal:** Complete by Friday, February 20th 
 
-
+### Fix Asus Eee PC
 
 
 
