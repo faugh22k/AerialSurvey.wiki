@@ -24,7 +24,7 @@
 **Goal:** Complete by Friday, February 20th 
 
 ## Fix Asus Eee PC
-_Windows 7 Home Premium successfully installed._
+_Windows 7 Home Premium successfully installed._  
 *
 
 
