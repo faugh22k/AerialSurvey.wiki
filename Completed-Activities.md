@@ -19,6 +19,7 @@ _completed: Sunday, March 1st_
       * Python 2.7.9
       * GitHub (includes Git and Git Shell for command-line commands)
       * Sublime Text 2.0.2
+      * Visual Studio 2013 (Free Version)
    * Security
       * McAfee VirusScan Enterprise (The School's)
       * Spybot - Search & Destroy (Free Version)
