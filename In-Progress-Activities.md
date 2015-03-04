@@ -4,6 +4,7 @@
 * Determine whether any more data is available from the GPS
 
 **Goal:** Complete by Thursday, March 5th 
+
 **Kim**
    
    
@@ -12,6 +13,7 @@
 * Install any needed resources on the surface
 
 **Goal:** Complete by Thursday, March 5th 
+
 **Elizabeth**
 
 
@@ -22,10 +24,11 @@
 
 
 **Stretch Goal:** Complete by Thursday, March 5th 
+
 **Kim/Elizabeth if she finishes with the Surface Tasks**
 
 
-
+ 
 
 
 
