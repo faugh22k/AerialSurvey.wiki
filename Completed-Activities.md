@@ -1,15 +1,3 @@
-## Choose Libraries   
-_completed: Tuesday, February 17th_
-
-1. GIS: pyshp
-   * [github repository](https://github.com/GeospatialPython/pyshp) 
-   * [wiki](https://code.google.com/p/pyshp/w/list)
-   * [shapefile technical specification](http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf)
-   * [example](https://code.google.com/p/pyshp/wiki/PyShpDocs)
-2. GPS: gpsd
-   * [post about project with gpsd](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
-   * [simple example](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
-
 ## Fix Asus Eee PC
 _completed: Sunday, March 1st_
 
@@ -27,6 +15,32 @@ _completed: Sunday, March 1st_
       * Google Chrome (includes Adobe Flash Player, apparently)
       * Adobe Reader XI
       * Java 8 SE Runtime Environment
+
+## Connect to GPS
+_completed: Wednesday, February 25th_
+
+* Established connection using pyserial and pynmea
+* Read preliminary data from GPS
+
+## Read GIS
+_completed: Thursday, February 19th_
+
+* Read the shapes from GIS shp file
+   * Get the x,y coordinates for each shape
+
+## Choose Libraries   
+_completed: Tuesday, February 17th_
+
+1. GIS: pyshp
+   * [github repository](https://github.com/GeospatialPython/pyshp) 
+   * [wiki](https://code.google.com/p/pyshp/w/list)
+   * [shapefile technical specification](http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf)
+   * [example](https://code.google.com/p/pyshp/wiki/PyShpDocs)
+2. GPS: gpsd
+   * [post about project with gpsd](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
+   * [simple example](http://blog.perrygeo.net/2007/05/27/python-gpsd-bindings/)
+
+
 
 
  
