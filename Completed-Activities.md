@@ -27,6 +27,7 @@ _completed: Thursday, February 19th_
 
 * Read the shapes from GIS shp file
    * Get the x,y coordinates for each shape
+   * library: pyshp
 
 ## Choose Libraries   
 _completed: Tuesday, February 17th_
