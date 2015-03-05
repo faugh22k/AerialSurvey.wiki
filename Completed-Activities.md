@@ -1,7 +1,7 @@
 ## Setup Surface Pro 2
 _completed: Thursday, March 5th_
 
-Programs Installed:
+Programs Installed:  
 * Development-Related
    * Python 2.7.9
    * GitHub (includes Git and Git Shell)
