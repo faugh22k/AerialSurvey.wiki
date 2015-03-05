@@ -1,3 +1,16 @@
+## Setup Surface Pro 2
+_completed: Thursday, March 5th_
+
+Programs Installed:
+* Development-Related
+   * Python 2.7.9
+   * GitHub (includes Git and Git Shell)
+   * Sublime Text 2.0.2
+   * Visual Studio 2013 (Free Version)
+* Security
+   * McAfee VirusScan Enterprise (The School's)
+   * Spybot - Search & Destroy (Free Version)
+
 ## Fix Asus Eee PC
 _completed: Sunday, March 1st_
 
