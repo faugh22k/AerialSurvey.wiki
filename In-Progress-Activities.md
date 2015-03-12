@@ -1,3 +1,5 @@
+(license to add: gpl v3, provided that compatible with the libraries we're using)
+
 ## GPS Data
 * Parse Binary data from GPS
    * Using pygarmin
