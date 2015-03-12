@@ -1,31 +1,24 @@
 ## GPS Data
-* Determine whether coordinates are accurate
-* Determine whether coordinates ever change
-* Determine whether any more data is available from the GPS
+* Parse Binary data from GPS
+   * Using pygarmin
 
-**Goal:** Complete by Thursday, March 5th 
+**Goal:** Complete by Saturday, March 12th 
 
 **Kim**
    
-   
-## Surface Pro Testing
-* Test code on the surface
-* Install any needed resources on the surface
-
-**Goal:** Complete by Thursday, March 5th 
-
-**Elizabeth**
-
 
 ## Drawing
 * Successfully install library (for scale, zoom, and translate support)
    * Run simple/tutorial code successfully
+* Alternative: figure how to scale, zoom, and translate the objects instead of doing it to the canvas
+   * this is messy, but there seem to be no libraries that offer support for this
 * Draw the GIS lines and the location received from the GPS
+* Have rotation, translation, and scaling working
 
 
-**Stretch Goal:** Complete by Thursday, March 5th 
+**Stretch Goal:** Complete by Sunday, March 22nd 
 
-**Kim/Elizabeth if she finishes with the Surface Tasks**
+**Elizabeth**
 
 
  
