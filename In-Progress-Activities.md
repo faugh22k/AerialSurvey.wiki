@@ -1,4 +1,4 @@
-(license to add: gpl v3, provided that compatible with the libraries we're using)
+(license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
 ## GPS Data
 * Parse Binary data from GPS
