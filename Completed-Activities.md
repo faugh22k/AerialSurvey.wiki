@@ -2,6 +2,7 @@
 _completed: during Spring Break_
 
 [GPS Gate Website](http://gpsgate.com/products/gpsgate_client)
+   * [User Guide](http://gpsgate.com/support/client_users_guide)
 
 GPS Gate is a program that takes GPS input and sends it out in a number of ways. Its main purpose is to allow multiple programs to access the GPS at once: they connect to different virtual ports created by GPS Gate since only one program can connect to a port at once. GPS Gate provides support for Garmin GPSs: it converts from the Garmin Binary Data to NMEA, which it sends to the virtual ports. 
 
