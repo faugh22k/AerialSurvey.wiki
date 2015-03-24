@@ -1,3 +1,19 @@
+## Setup GPS Gate
+_completed: during Spring Break_
+
+[GPS Gate Website](http://gpsgate.com/products/gpsgate_client)
+
+GPS Gate is a program that takes GPS input and sends it out in a number of ways. Its main purpose is to allow multiple programs to access the GPS at once: they connect to different virtual ports created by GPS Gate since only one program can connect to a port at once. GPS Gate provides support for Garmin GPSs: it converts from the Garmin Binary Data to NMEA, which it sends to the virtual ports. 
+
+## Translate, Rotate, Scale
+_completed: during Spring Break_
+
+Calculate transformed coordinates for Rotate, Scale, and Transform
+   * (scale and rotate both occur around a specified point)
+
+Successfully display GIS Flight Lines at a reasonable scale, and rotate around a made-up GPS location
+   * (rotation will occur around the current GPS location)
+
 ## Setup Surface Pro 2
 _completed: Thursday, March 5th_
 
