@@ -5,7 +5,7 @@
    * The data from the virtual COM port is not in NMEA format, though the GPS Gate logger shows that it has the correctly formatted NMEA data
    * Moving Forward: try reading the data from a socket, as well as from a different port. 
 
-**Goal:** Complete by Thursday, March 24th 
+**Goal:** Complete by Thursday, March 26th 
 
 **Kim**
    
