@@ -1,29 +1,31 @@
 (license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
 ## GPS Data
-* Parse Binary data from GPS
-   * Using pygarmin
+* Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
+   * The data from the virtual COM port is not in NMEA format, though the GPS Gate logger shows that it has the correctly formatted NMEA data
+   * Moving Forward: try reading the data from a socket, as well as from a different port. 
 
-**Goal:** Complete by Saturday, March 12th 
+**Goal:** Complete by Thursday, March 24th 
 
 **Kim**
    
 
-## Drawing
-* Successfully install library (for scale, zoom, and translate support)
-   * Run simple/tutorial code successfully
-* Alternative: figure how to scale, zoom, and translate the objects instead of doing it to the canvas
-   * this is messy, but there seem to be no libraries that offer support for this
-* Draw the GIS lines and the location received from the GPS
-* Have rotation, translation, and scaling working
+## Draw Breadcrumbs
 
+Write the back-end and front-end necessary to support drawing breadcrumbs. For testing, work from a file with sample GPS data. Draw the breadcrumbs for the data in the file. 
 
-**Stretch Goal:** Complete by Sunday, March 22nd 
+**Goal** Complete by Friday, March 27th
 
 **Elizabeth**
 
 
- 
+## Create File Structure and Official Program Code
+
+Currently, due to the nature of our work with different libraries and testing, our code is divided into different pieces. Combine all of the code that we will be using into the actual program structure. Put it on Github
+
+**Goal** Complete by Saturday, March 28th
+
+**Kim** 
 
 
 
