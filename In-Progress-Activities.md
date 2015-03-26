@@ -12,9 +12,13 @@
 
 ## Draw Breadcrumbs
 
-Write the back-end and front-end necessary to support drawing breadcrumbs. For testing, work from a file with sample GPS data. Draw the breadcrumbs for the data in the file. 
+* auto center and rotate about the center point (provided by the gps)
+* Write the back-end and front-end necessary to support drawing breadcrumbs. For testing, work from a file with sample GPS data. Draw the breadcrumbs for the data in the file. 
+   * change breadcrumbs from dots to dash 
+   * scale line weights by scaling
 
-**Goal** Complete by Friday, March 27th
+
+**Goal** Complete by Tuesday, March 31
 
 **Elizabeth**
 
