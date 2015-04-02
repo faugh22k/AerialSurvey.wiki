@@ -1,7 +1,7 @@
 ## GPS Data
 _completed Wednesday, April 1st_
 * Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
-   * Parse the received NMEA data. (only GPGGA sentences)
+* Parse the received NMEA data. (only GPGGA sentences) 
    * Get valid Latitude and Longitude, converted into decimal format rather than minutes and seconds
 
 ## Setup GPS Gate
