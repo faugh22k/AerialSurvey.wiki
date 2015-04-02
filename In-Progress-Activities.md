@@ -1,13 +1,5 @@
 (license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
-## GPS Data
-* Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
-   * The data from the virtual COM port is not in NMEA format, though the GPS Gate logger shows that it has the correctly formatted NMEA data
-   * Moving Forward: try reading the data from a socket, as well as from a different port. 
-
-**Goal:** Complete by Thursday, March 26th 
-
-**Kim**
    
 
 ## Draw Breadcrumbs
