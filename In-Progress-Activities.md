@@ -9,6 +9,7 @@
 **Kim**
 
 ## Draw Breadcrumbs
+_question: Elizabeth, merge with the initial progress reported in completed activities? We don't have it with real data yet, but we have the back-end, no? Either way is fine--just jotting this down so we don't forget._
 
 * auto center and rotate about the center point (provided by the gps)
 * Write the back-end and front-end necessary to support drawing breadcrumbs. For testing, work from a file with sample GPS data. Draw the breadcrumbs for the data in the file. 
