@@ -1,4 +1,4 @@
-## GPS Data
+## Read GPS Data
 _completed Wednesday, April 1st_
 * Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
 * Parse the received NMEA data. (only GPGGA sentences) 
