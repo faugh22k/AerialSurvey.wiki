@@ -1,6 +1,12 @@
 (license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
-   
+## Incorporate GPS code into other project code
+
+* note: this will require some minor restructuring since the current GPS code is simply a script for reading from the gps. 
+
+**Goal: complete by Saturday, April 4th**
+
+**Kim**
 
 ## Draw Breadcrumbs
 
@@ -19,7 +25,7 @@
 
 Currently, due to the nature of our work with different libraries and testing, our code is divided into different pieces. Combine all of the code that we will be using into the actual program structure. Put it on Github
 
-**Goal** Complete by Saturday, March 28th
+**Goal** Complete by Friday, April 3rd
 
 **Kim** 
 
