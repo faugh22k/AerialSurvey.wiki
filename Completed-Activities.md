@@ -4,6 +4,12 @@ _completed Wednesday, April 1st_
 * Parse the received NMEA data. (only GPGGA sentences) 
    * Get valid Latitude and Longitude, converted into decimal format rather than minutes and seconds
 
+## Draw Ramps; Draw initial Breadcrumbs
+_completed Friday, March 27th_
+
+* Read in ramp data and display differently than flight lines
+* Draw Breadcrumbs using fake data while waiting for current GPS Data
+
 ## Setup GPS Gate
 _completed: during Spring Break_
 
