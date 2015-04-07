@@ -4,7 +4,7 @@
 
 * note: this will require some minor restructuring since the current GPS code is simply a script for reading from the gps. 
 
-**Goal: complete by Saturday, April 4th**
+**Goal: complete by Thursday, April 9th**
 
 **Kim**
 
