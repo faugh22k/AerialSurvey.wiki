@@ -22,15 +22,6 @@ _question: Elizabeth, merge with the initial progress reported in completed acti
 **Elizabeth**
 
 
-## Create File Structure and Official Program Code
-
-Currently, due to the nature of our work with different libraries and testing, our code is divided into different pieces. Combine all of the code that we will be using into the actual program structure. Put it on Github
-
-**Goal** Complete by Friday, April 3rd
-
-**Kim** 
-
-
 
 
 ====================== 
