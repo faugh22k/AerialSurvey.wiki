@@ -1,3 +1,13 @@
+## Incorporate GPS Code
+_completed Monday, April 13th_
+Incorporated gps code into new Application code.
+
+
+## Create Main Application Code 
+_completed Monday, April 13th_
+Restructured the existed code into a structure more geared toward using as part of an Application. Created a class that runs the Navigation mode of the Application, and creates a window that contains buttons and a canvas
+
+
 ## Read GPS Data
 _completed Wednesday, April 1st_
 * Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
