@@ -4,7 +4,7 @@
  
 * currently the transformations of the new Application code do not function completely correctly, making it difficult to conclusively text the GPS code. Elizabeth just fixed some issues with transformations in the master branch, so we'll be discussing the changes made (not visible on github because the compiled files were pushed, not the .py files). I'll update according to those changes: hopefully this should resolve the trouble. 
 
-**Goal: complete by Wednesday, April 15th**
+**Goal:** complete by Wednesday, April 15th   
 
 **Kim**
 
