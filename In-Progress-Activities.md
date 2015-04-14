@@ -1,10 +1,10 @@
 (license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
-## Incorporate GPS code into other project code
+## Test Incorporated GPS code; Fix Transformations in Application Code 
+ 
+* currently the transformations of the new Application code do not function completely correctly, making it difficult to conclusively text the GPS code. Elizabeth just fixed some issues with transformations in the master branch, so we'll be discussing the changes made (not visible on github because the compiled files were pushed, not the .py files). I'll update according to those changes: hopefully this should resolve the trouble. 
 
-* note: this will require some minor restructuring since the current GPS code is simply a script for reading from the gps. 
-
-**Goal: complete by Thursday, April 9th**
+**Goal: complete by Wednesday, April 15th**
 
 **Kim**
 
