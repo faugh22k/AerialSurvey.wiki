@@ -14,9 +14,31 @@ Completed documentation commenting in files we created.
 
 
 ## Drew Plane
-_completed Monday, April 30th_
+_completed Thursday, April 30th_
 
 Drew an isosceles triangle representing the plane, with the tip pointing in the direction indicated by the bearing read from the GPS.
+
+
+## Restructure and Reorganize Transformations 
+
+_completed Wednesday, April 29th
+
+* When incorporating the Transformation code into the rest of the application code, we discovered that it was structured in a way that required a the caller to keep track of more things than would be best (from maintainability standpoint). We're making a couple changes to the structure of the calculations of the display coordinates (gotten in relation to original lat,long, and the current scale, transform, and rotate of the canvas from a center point).  
+
+**Elizabeth**
+
+
+## Add Preflight Mode
+
+_completed Tuesday, April 22nd_
+
+* Mode is needed to set colors, gis files, and line weights. 
+* Add main application code to switch from preflight mode to navigation mode 
+
+**Kim** 
+
+
+
 
 
 ## Incorporate GPS Code
@@ -36,6 +58,19 @@ _completed Wednesday, April 1st_
 * Get GPS Data from GPS Gate output [(about GPS Gate)](https://github.com/faugh22k/AerialSurvey/wiki/Completed-Activities#setup-gps-gate)
 * Parse the received NMEA data. (only GPGGA sentences) 
    * Get valid Latitude and Longitude, converted into decimal format rather than minutes and seconds
+
+
+## Draw Breadcrumbs
+
+_completed Monday, March 31st_
+
+* auto center and rotate about the center point (provided by the gps)
+* Write the back-end and front-end necessary to support drawing breadcrumbs. For testing, work from a file with sample GPS data. Draw the breadcrumbs for the data in the file. 
+   * change breadcrumbs from dots to dash 
+   * scale line weights by scaling
+
+**Elizabeth**
+
 
 ## Draw Ramps; Draw initial Breadcrumbs
 _completed Friday, March 27th_
