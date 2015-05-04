@@ -1,3 +1,22 @@
+## Completed Commenting Code in Created Files
+_completed Sunday, May 3rd_
+
+Completed documentation commenting in files we created.  
+* aerialSurveyApplication.py
+* breadcrumbs.py
+* flightPlan.py
+* gpsReader.py
+* line.py
+* navigationManager.py
+* point.py
+* preflightMode.py
+* shapefile.py
+
+
+## Drew Plane
+_completed Monday, April 30th_
+
+Drew an isosceles triangle representing the plane, with the tip pointing in the direction indicated by the bearing read from the GPS.
 
 
 ## Incorporate GPS Code
