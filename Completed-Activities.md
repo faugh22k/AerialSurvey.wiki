@@ -13,10 +13,12 @@ Completed documentation commenting in files we created.
 * shapefile.py
 
 
-## Breadcrumbs clear
+## Breadcrumbs Functionality
 _completed Friday, May 1st_
 
 Added ability to clear the display of breadcrumbs. The points themselves remain stored since they should be included in any file export. 
+
+Stabilized display of breadcrumbs so that the same breadcrumb points will display (we only draw them at a certain frequency, because otherwise we would have a very crowded display). Before, different breadcrumbs would display at each refresh, creating a disorienting shifting display. 
 
  
 ## Full GPS Incorporation; Working Refresh Runtime Structure
