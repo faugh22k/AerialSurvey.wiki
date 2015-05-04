@@ -13,6 +13,25 @@ Completed documentation commenting in files we created.
 * shapefile.py
 
 
+## Breadcrumbs clear
+_completed Friday, May 1st_
+
+Added ability to clear the display of breadcrumbs. The points themselves remain stored since they should be included in any file export. 
+
+ 
+## Full GPS Incorporation; Working Refresh Runtime Structure
+_completed Friday, May 1st_
+
+Fully incorporated GPS:
+   * read latitude, longitude, bearing, and ground speed
+   * Skip to the most recently sent data, since it is given faster than we can process it
+      * Reading until running out of data does not work by itself, since the GPS data is given so fast; also use a time filter in GPSGate to cut back on the rate at which data is given.
+
+Runtime Structure:
+   * Use a delayed recursive call in order to continually perform data retrieval and display updates
+      * Without a recursive call (such as an infinite loop) the display never actually repaints until the application stops running, due to the way Python handles threading
+
+ 
 ## Drew Plane
 _completed Thursday, April 30th_
 
