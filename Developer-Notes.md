@@ -13,7 +13,7 @@
 * The GPS gives data faster than the application can process it.
    * skip to the last line when reading in data
    * use time filter in GPSGate so that data is sent at a maximum rate
-      * even when getting the last line, data come in too fast without the filter
+      * even when getting the last line, data comes in too fast without the filter
 
 
 ##Backend
