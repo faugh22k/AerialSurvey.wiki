@@ -21,7 +21,7 @@ Drew an isosceles triangle representing the plane, with the tip pointing in the 
 
 ## Restructure and Reorganize Transformations 
 
-_completed Wednesday, April 29th
+_completed Wednesday, April 29th_
 
 * When incorporating the Transformation code into the rest of the application code, we discovered that it was structured in a way that required a the caller to keep track of more things than would be best (from maintainability standpoint). We're making a couple changes to the structure of the calculations of the display coordinates (gotten in relation to original lat,long, and the current scale, transform, and rotate of the canvas from a center point).  
 
@@ -36,9 +36,6 @@ _completed Tuesday, April 22nd_
 * Add main application code to switch from preflight mode to navigation mode 
 
 **Kim** 
-
-
-
 
 
 ## Incorporate GPS Code
