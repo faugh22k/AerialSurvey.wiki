@@ -1,8 +1,9 @@
 _please refer to the requirements document_
 
 ##Navigation Manager - User Interface
-* Display Ground Speed
+* Display Ground Speed and other GPS data
 * Make buttons larger
+* Display map data underneath lines and points
 
 ##Pre-flight Mode
 * Fill screen
