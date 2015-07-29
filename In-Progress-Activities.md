@@ -1,7 +1,10 @@
 (license to add: gpl v3, provided that it's compatible with the libraries we're using)
 
 
+## Working on Issue 6: smoother automatic rotation   
+_Elizabeth Fong_   
 
+* can't be tested due to lack of GPS and tablet   
 
 
 ====================== 
