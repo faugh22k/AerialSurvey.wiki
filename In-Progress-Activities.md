@@ -4,6 +4,7 @@
 ## Issue 6: smoother automatic rotation   
 _Elizabeth Fong_   
 
+* completed on 29th July 2015, but untested
 * can't be tested due to lack of GPS and tablet   
 
 
